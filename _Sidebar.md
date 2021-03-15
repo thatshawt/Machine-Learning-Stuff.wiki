@@ -1,1 +1,1 @@
-what lol
+[what](https://github.com/thatshawt/Machine-Learning-Stuff/wiki)
